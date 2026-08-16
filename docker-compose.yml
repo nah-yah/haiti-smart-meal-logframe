@@ -1,0 +1,28 @@
+# Deux services sur la meme image, dans l'ordre ou ils doivent tourner.
+#
+#   docker compose run --rm pipeline    genere les donnees puis rend la main
+#   docker compose up dashboard         sert le tableau de bord sur le port 8501
+#
+# Le volume partage est ce qui relie les deux : le pipeline y ecrit ses
+# sorties, le tableau de bord les y lit. Sans lui, le conteneur du tableau de
+# bord demarrerait sur un data/ vide et afficherait son ecran d'attente.
+
+services:
+  pipeline:
+    build: .
+    image: smart-logframe:latest
+    command: python main.py
+    volumes:
+      - donnees:/app/data
+
+  dashboard:
+    build: .
+    image: smart-logframe:latest
+    ports:
+      - "8501:8501"
+    volumes:
+      - donnees:/app/data
+    restart: unless-stopped
+
+volumes:
+  donnees:

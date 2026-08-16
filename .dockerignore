@@ -1,0 +1,26 @@
+# Ce qui n'a rien a faire dans le contexte de construction.
+# Chaque entree evite d'envoyer au demon Docker des fichiers qui alourdiraient
+# la construction sans jamais servir a l'execution.
+
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Les donnees se regenerent dans le conteneur : la simulation est semee.
+data/raw/
+data/processed/
+
+.git/
+.gitignore
+.vscode/
+.claude/
+notebooks/
+README_files/
+README.html
+
+*.log
+.DS_Store
+Thumbs.db

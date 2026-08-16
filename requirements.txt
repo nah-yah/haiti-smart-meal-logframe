@@ -1,0 +1,9 @@
+pandas
+numpy
+plotly
+statsmodels
+streamlit
+scikit-learn
+xgboost
+prophet
+SQLAlchemy

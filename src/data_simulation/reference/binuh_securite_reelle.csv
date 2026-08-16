@@ -1,0 +1,9 @@
+trimestre,personnes_tuees,source_valeur,source
+2024-Q4,1732,publie,"BINUH - au moins 1732 tues et 411 blesses au quatrieme trimestre 2024"
+2025-Q1,1573,derive,"Deduit du total annuel 2025 (5915 tues) moins les T3 et T4 publies; reparti a parts egales entre T1 et T2"
+2025-Q2,1572,derive,"Deduit du total annuel 2025 (5915 tues) moins les T3 et T4 publies; reparti a parts egales entre T1 et T2"
+2025-Q3,1247,publie,"BINUH - rapport trimestriel juillet a septembre 2025 (1247 tues; 710 blesses)"
+2025-Q4,1523,publie,"BINUH - rapport trimestriel octobre a decembre 2025 (1523 tues; 806 blesses)"
+2026-Q1,1500,non_publie,"Aucun bilan trimestriel national accessible pour 2026; maintenu au niveau du dernier trimestre publie"
+2026-Q2,1500,non_publie,"Aucun bilan trimestriel national accessible pour 2026; maintenu au niveau du dernier trimestre publie"
+2026-Q3,1500,non_publie,"Aucun bilan trimestriel national accessible pour 2026; maintenu au niveau du dernier trimestre publie"

@@ -1,0 +1,4 @@
+periode_debut,periode_fin,pct_phase3_plus,pct_phase4,personnes_phase3_plus,source_valeur,source
+2024-08,2025-02,48.0,18.0,5400000,publie,"IPC/CNSA - analyse aout 2024 a fevrier 2025 (5.4 M de personnes; 48 % de la population analysee; 2 M en phase 4)"
+2025-09,2026-02,52.0,17.0,5830000,publie,"IPC/CNSA - analyse septembre 2025 a fevrier 2026 (5.83 M de personnes; 1.9 M en phase 4; 3.8 M en phase 3)"
+2026-03,2026-06,53.0,18.0,5910000,publie,"IPC/CNSA - projection mars a juin 2026 (5.91 M de personnes; pres de 2 M en phase 4)"
